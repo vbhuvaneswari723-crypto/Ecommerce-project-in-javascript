@@ -1,6 +1,5 @@
 let cart = [];
 let total = 0;
-
 // Add to Cart
 function addToCart(product, price) {
     cart.push({ product, price });
@@ -41,20 +40,17 @@ document.addEventListener("click", function (event) {
 })
 
 
-
-
 // Checkout
-
 function checkout() {
     if (cart.length === 0) {
         alert("Your cart is empty!");
     } else {
-        alert(Thanks for shopping! Total: $${total});
+        alert(`Thanks for shopping! Total: $${total}`);
         cart = [];
         total = 0;
         document.getElementById("cart-count").innerText = 0;
         updateCart();
-        toggleCart(); // close after checkout
+        toggleCart(); 
     }
 }
 
